@@ -1,6 +1,10 @@
-# Smart Doc Assistant V2
+# Smart Doc Assistant V2 (simplificado)
 
 MVP de RAG com FastAPI, Gemini e FAISS para perguntas sobre PDFs.
+
+## Descrição
+
+Pretendi simplificar o projeto e tomar melhores decisões para poder fazer uma aplicação mais escalável futuramente.
 
 ## Requisitos
 - Python 3.10+
